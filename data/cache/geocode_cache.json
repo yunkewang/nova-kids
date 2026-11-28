@@ -5290,5 +5290,33 @@
     "longitude": null,
     "confidence": null,
     "resolved_at": "2026-11-25T20:08:11.804857+00:00"
+  },
+  "Richard Byrd Library, Richard Byrd Group Study Room, Springfield, VA": {
+    "query": "Richard Byrd Library, Richard Byrd Group Study Room, Springfield, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-11-28T18:21:00.707037+00:00"
+  },
+  "Richard Byrd Library, Richard Byrd Group Study Room, Springfield, Fairfax County, VA": {
+    "query": "Richard Byrd Library, Richard Byrd Group Study Room, Springfield, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-11-28T18:21:01.900811+00:00"
+  },
+  "Richard Byrd Library, Richard Byrd Group Study Room, Fairfax County, VA": {
+    "query": "Richard Byrd Library, Richard Byrd Group Study Room, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-11-28T18:21:03.138887+00:00"
+  },
+  "Richard Byrd Library, Richard Byrd Group Study Room": {
+    "query": "Richard Byrd Library, Richard Byrd Group Study Room",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-11-28T18:21:04.300740+00:00"
   }
 }
