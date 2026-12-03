@@ -5318,5 +5318,131 @@
     "longitude": null,
     "confidence": null,
     "resolved_at": "2026-11-28T18:21:04.300740+00:00"
+  },
+  "Downtown Holiday Market": {
+    "query": "Downtown Holiday Market",
+    "latitude": 38.897329,
+    "longitude": -77.022974,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:31.563095+00:00"
+  },
+  "Bee Happy Place": {
+    "query": "Bee Happy Place",
+    "latitude": 38.699713,
+    "longitude": -77.459962,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:33.588255+00:00"
+  },
+  "Franklin Middle School": {
+    "query": "Franklin Middle School",
+    "latitude": 38.907288,
+    "longitude": -77.420843,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:35.091512+00:00"
+  },
+  "Old Firehouse Center": {
+    "query": "Old Firehouse Center",
+    "latitude": 39.573705,
+    "longitude": -76.994973,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:37.191560+00:00"
+  },
+  "Creative Cauldron": {
+    "query": "Creative Cauldron",
+    "latitude": 38.881355,
+    "longitude": -77.169396,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:38.614749+00:00"
+  },
+  "9431 West Street, Manassas, VA, 20110, Manassas": {
+    "query": "9431 West Street, Manassas, VA, 20110, Manassas",
+    "latitude": 38.75012,
+    "longitude": -77.472814,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:39.730473+00:00"
+  },
+  "Arlington Mill Community Center, Arlington, Arlington County, VA": {
+    "query": "Arlington Mill Community Center, Arlington, Arlington County, VA",
+    "latitude": 38.856379,
+    "longitude": -77.112193,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:41.644405+00:00"
+  },
+  "Hogback Mountain Pony Rides": {
+    "query": "Hogback Mountain Pony Rides",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-03T14:24:43.413403+00:00"
+  },
+  "Lidl": {
+    "query": "Lidl",
+    "latitude": 38.908355,
+    "longitude": -77.543504,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:44.775751+00:00"
+  },
+  "Langley Shopping Center": {
+    "query": "Langley Shopping Center",
+    "latitude": 38.989888,
+    "longitude": -76.98657,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:46.012918+00:00"
+  },
+  "Friday, Dec. 4 - Modified Hours": {
+    "query": "Friday, Dec. 4 - Modified Hours",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-03T14:24:48.154052+00:00"
+  },
+  "43800 Olympic Blvd, Leesburg, VA 201761, Leesburg": {
+    "query": "43800 Olympic Blvd, Leesburg, VA 201761, Leesburg",
+    "latitude": 39.105367,
+    "longitude": -77.484715,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:50.311547+00:00"
+  },
+  "Travinia Italian Kitchen": {
+    "query": "Travinia Italian Kitchen",
+    "latitude": 38.916857,
+    "longitude": -77.02764,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:51.990006+00:00"
+  },
+  "Lightridge High School, Loudoun County, VA": {
+    "query": "Lightridge High School, Loudoun County, VA",
+    "latitude": 38.921168,
+    "longitude": -77.58666,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-03T14:24:53.624118+00:00"
+  },
+  "Fox Mill Woods Swim & Tennis Club Fox Mill Woods Swim & Tennis2634A Black Fir CourtReston, VA 20191, Reston, Fairfax County, VA": {
+    "query": "Fox Mill Woods Swim & Tennis Club Fox Mill Woods Swim & Tennis2634A Black Fir CourtReston, VA 20191, Reston, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-03T14:24:55.142225+00:00"
+  },
+  "Fox Mill Woods Swim & Tennis Club Fox Mill Woods Swim & Tennis2634A Black Fir CourtReston, VA 20191, Reston, VA": {
+    "query": "Fox Mill Woods Swim & Tennis Club Fox Mill Woods Swim & Tennis2634A Black Fir CourtReston, VA 20191, Reston, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-03T14:24:56.828828+00:00"
+  },
+  "Fox Mill Woods Swim & Tennis Club Fox Mill Woods Swim & Tennis2634A Black Fir CourtReston, VA 20191, Fairfax County, VA": {
+    "query": "Fox Mill Woods Swim & Tennis Club Fox Mill Woods Swim & Tennis2634A Black Fir CourtReston, VA 20191, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-03T14:24:58.704921+00:00"
+  },
+  "Fox Mill Woods Swim & Tennis Club Fox Mill Woods Swim & Tennis2634A Black Fir CourtReston, VA 20191": {
+    "query": "Fox Mill Woods Swim & Tennis Club Fox Mill Woods Swim & Tennis2634A Black Fir CourtReston, VA 20191",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-03T14:25:00.609281+00:00"
   }
 }
