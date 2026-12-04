@@ -5444,5 +5444,12 @@
     "longitude": null,
     "confidence": null,
     "resolved_at": "2026-12-03T14:25:00.609281+00:00"
+  },
+  "Bee Happy Place, Fairfax County, VA": {
+    "query": "Bee Happy Place, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-04T19:21:24.675742+00:00"
   }
 }
