@@ -5451,5 +5451,124 @@
     "longitude": null,
     "confidence": null,
     "resolved_at": "2026-12-04T19:21:24.675742+00:00"
+  },
+  "Falls Church Community Center, Falls Church, Fairfax County, VA": {
+    "query": "Falls Church Community Center, Falls Church, Fairfax County, VA",
+    "latitude": 38.886318,
+    "longitude": -77.171795,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:12.416218+00:00"
+  },
+  "Courthaus Social American Beer Garden / 2300 Clarendon Blvd, Arlington VA 22201, Arlington": {
+    "query": "Courthaus Social American Beer Garden / 2300 Clarendon Blvd, Arlington VA 22201, Arlington",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-05T23:40:13.604589+00:00"
+  },
+  "Courthaus Social American Beer Garden / 2300 Clarendon Blvd, Arlington VA 22201": {
+    "query": "Courthaus Social American Beer Garden / 2300 Clarendon Blvd, Arlington VA 22201",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-05T23:40:14.893757+00:00"
+  },
+  "Mason Square | 3351 Fairfax Dr Arlington VA 22201, Fairfax": {
+    "query": "Mason Square | 3351 Fairfax Dr Arlington VA 22201, Fairfax",
+    "latitude": 38.885088,
+    "longitude": -77.101027,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:16.332374+00:00"
+  },
+  "The JK Community Farm": {
+    "query": "The JK Community Farm",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-05T23:40:17.388130+00:00"
+  },
+  "7500 Accotink Park Road, Springfield, VA 22150, Springfield, VA, Springfield": {
+    "query": "7500 Accotink Park Road, Springfield, VA 22150, Springfield, VA, Springfield",
+    "latitude": 38.801697,
+    "longitude": -77.228921,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:18.492374+00:00"
+  },
+  "The Anthem": {
+    "query": "The Anthem",
+    "latitude": 38.880065,
+    "longitude": -77.025897,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:19.537076+00:00"
+  },
+  "427 Carlisle Drive, #Suite A, Herndon, VA 20170, Herndon, VA, Herndon": {
+    "query": "427 Carlisle Drive, #Suite A, Herndon, VA 20170, Herndon, VA, Herndon",
+    "latitude": 38.96239,
+    "longitude": -77.368586,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:20.772577+00:00"
+  },
+  "2310 Colts Neck Rd., Reston, VA, 20191, Reston": {
+    "query": "2310 Colts Neck Rd., Reston, VA, 20191, Reston",
+    "latitude": 38.936644,
+    "longitude": -77.360809,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:21.922339+00:00"
+  },
+  "11762 Harpers Ferry Road, Purcellville, VA 20132, Purcellville, VA, Purcellville": {
+    "query": "11762 Harpers Ferry Road, Purcellville, VA 20132, Purcellville, VA, Purcellville",
+    "latitude": 39.318886,
+    "longitude": -77.706469,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:23.154831+00:00"
+  },
+  "Middleburg Community Center, Middleburg, Loudoun County, VA": {
+    "query": "Middleburg Community Center, Middleburg, Loudoun County, VA",
+    "latitude": 38.968091,
+    "longitude": -77.738954,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:24.360383+00:00"
+  },
+  "Hal & Berni Hanson Park": {
+    "query": "Hal & Berni Hanson Park",
+    "latitude": 38.972902,
+    "longitude": -77.550261,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:25.474556+00:00"
+  },
+  "Jammin Java": {
+    "query": "Jammin Java",
+    "latitude": 38.904181,
+    "longitude": -77.261163,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:26.518434+00:00"
+  },
+  "Franklin Park (Purcellville), Purcellville, Loudoun County, VA": {
+    "query": "Franklin Park (Purcellville), Purcellville, Loudoun County, VA",
+    "latitude": 39.131706,
+    "longitude": -77.728122,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:27.719657+00:00"
+  },
+  "Brambleton Middle School, Brambleton, Loudoun County, VA": {
+    "query": "Brambleton Middle School, Brambleton, Loudoun County, VA",
+    "latitude": 38.979844,
+    "longitude": -77.551714,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:29.083437+00:00"
+  },
+  "Davio's Northern Italian Steakhouse": {
+    "query": "Davio's Northern Italian Steakhouse",
+    "latitude": 38.948574,
+    "longitude": -77.338544,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-05T23:40:30.340634+00:00"
+  },
+  "Latest News": {
+    "query": "Latest News",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-05T23:40:31.436810+00:00"
   }
 }
