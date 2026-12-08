@@ -5570,5 +5570,26 @@
     "longitude": null,
     "confidence": null,
     "resolved_at": "2026-12-05T23:40:31.436810+00:00"
+  },
+  "Arena Stage": {
+    "query": "Arena Stage",
+    "latitude": 39.256834,
+    "longitude": -77.222326,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-08T03:52:00.755423+00:00"
+  },
+  "Jimmy's Old Town Tavern": {
+    "query": "Jimmy's Old Town Tavern",
+    "latitude": 38.96946,
+    "longitude": -77.386272,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-08T03:52:01.945772+00:00"
+  },
+  "Walter E. Washington Convention Center": {
+    "query": "Walter E. Washington Convention Center",
+    "latitude": 38.905127,
+    "longitude": -77.022954,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-08T03:52:02.995213+00:00"
   }
 }
