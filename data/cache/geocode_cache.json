@@ -5591,5 +5591,75 @@
     "longitude": -77.022954,
     "confidence": 0.9,
     "resolved_at": "2026-12-08T03:52:02.995213+00:00"
+  },
+  "Little Sandy Feet": {
+    "query": "Little Sandy Feet",
+    "latitude": 38.819771,
+    "longitude": -77.415923,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-09T02:20:22.037702+00:00"
+  },
+  "Building Kidz of Franklin Farm": {
+    "query": "Building Kidz of Franklin Farm",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-09T02:20:23.398875+00:00"
+  },
+  "Twice Told Books": {
+    "query": "Twice Told Books",
+    "latitude": 39.044986,
+    "longitude": -77.487851,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-09T02:20:24.572403+00:00"
+  },
+  "Facility Closure": {
+    "query": "Facility Closure",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-09T02:20:25.725091+00:00"
+  },
+  "Illuminate Montessori at Broadlands, Broadlands, Loudoun County, VA": {
+    "query": "Illuminate Montessori at Broadlands, Broadlands, Loudoun County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-09T02:20:26.938691+00:00"
+  },
+  "Illuminate Montessori at Broadlands, Broadlands, VA": {
+    "query": "Illuminate Montessori at Broadlands, Broadlands, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-09T02:20:28.184392+00:00"
+  },
+  "Illuminate Montessori at Broadlands, Loudoun County, VA": {
+    "query": "Illuminate Montessori at Broadlands, Loudoun County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-09T02:20:29.428511+00:00"
+  },
+  "Illuminate Montessori at Broadlands": {
+    "query": "Illuminate Montessori at Broadlands",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-09T02:20:30.740141+00:00"
+  },
+  "The Sassy Ass Farm": {
+    "query": "The Sassy Ass Farm",
+    "latitude": 39.035829,
+    "longitude": -77.505332,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-09T02:20:31.984536+00:00"
+  },
+  "The Yards DC": {
+    "query": "The Yards DC",
+    "latitude": 38.875847,
+    "longitude": -77.004965,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-09T02:20:33.124004+00:00"
   }
 }
