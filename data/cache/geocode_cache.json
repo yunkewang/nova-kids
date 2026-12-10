@@ -5661,5 +5661,26 @@
     "longitude": -77.004965,
     "confidence": 0.9,
     "resolved_at": "2026-12-09T02:20:33.124004+00:00"
+  },
+  "8820 Rixlew Ln., Manassas, VA 20109, Phone:Fax:School Board Representative, Manassas": {
+    "query": "8820 Rixlew Ln., Manassas, VA 20109, Phone:Fax:School Board Representative, Manassas",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-10T01:36:02.560882+00:00"
+  },
+  "8820 Rixlew Ln., Manassas, VA 20109, Phone:Fax:School Board Representative": {
+    "query": "8820 Rixlew Ln., Manassas, VA 20109, Phone:Fax:School Board Representative",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-10T01:36:03.829998+00:00"
+  },
+  "Unity Reed High School, Manassas, Prince William County, VA": {
+    "query": "Unity Reed High School, Manassas, Prince William County, VA",
+    "latitude": 38.765187,
+    "longitude": -77.508878,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-10T01:36:05.297587+00:00"
   }
 }
