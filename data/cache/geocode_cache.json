@@ -5682,5 +5682,12 @@
     "longitude": -77.508878,
     "confidence": 0.9,
     "resolved_at": "2026-12-10T01:36:05.297587+00:00"
+  },
+  "42245 Black Hops Lane, Leesburg, VA 20176, Leesburg, VA, Leesburg": {
+    "query": "42245 Black Hops Lane, Leesburg, VA 20176, Leesburg, VA, Leesburg",
+    "latitude": 39.221486,
+    "longitude": -77.537587,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-11T07:14:21.898758+00:00"
   }
 }
