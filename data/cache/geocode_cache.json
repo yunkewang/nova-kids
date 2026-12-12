@@ -5689,5 +5689,12 @@
     "longitude": -77.537587,
     "confidence": 0.9,
     "resolved_at": "2026-12-11T07:14:21.898758+00:00"
+  },
+  "Lazy Dog Restaurant": {
+    "query": "Lazy Dog Restaurant",
+    "latitude": 38.877333,
+    "longitude": -77.441049,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-12T03:37:07.051118+00:00"
   }
 }
