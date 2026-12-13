@@ -5696,5 +5696,19 @@
     "longitude": -77.441049,
     "confidence": 0.9,
     "resolved_at": "2026-12-12T03:37:07.051118+00:00"
+  },
+  "Animal Welfare League of Arlington 2650 S Arlington Mill Dr, Arlington, VA, 22206, Arlington, Arlington County, VA": {
+    "query": "Animal Welfare League of Arlington 2650 S Arlington Mill Dr, Arlington, VA, 22206, Arlington, Arlington County, VA",
+    "latitude": 38.843506,
+    "longitude": -77.093112,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-13T05:41:03.179122+00:00"
+  },
+  "Tysons Corner Children's Center 8260 Greensboro Dr, Tysons, VA": {
+    "query": "Tysons Corner Children's Center 8260 Greensboro Dr, Tysons, VA",
+    "latitude": 38.923524,
+    "longitude": -77.229238,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-13T05:41:04.329796+00:00"
   }
 }
