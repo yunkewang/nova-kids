@@ -5710,5 +5710,33 @@
     "longitude": -77.229238,
     "confidence": 0.9,
     "resolved_at": "2026-12-13T05:41:04.329796+00:00"
+  },
+  "Academic Building one 3625 Potomac Ave, Alexandria VA, 22, Alexandria, Virginia, 22305, Alexandria": {
+    "query": "Academic Building one 3625 Potomac Ave, Alexandria VA, 22, Alexandria, Virginia, 22305, Alexandria",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-15T11:35:22.997559+00:00"
+  },
+  "Academic Building one 3625 Potomac Ave, Alexandria VA, 22, Alexandria, Virginia, 22305": {
+    "query": "Academic Building one 3625 Potomac Ave, Alexandria VA, 22, Alexandria, Virginia, 22305",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-15T11:35:25.000006+00:00"
+  },
+  "Virginia Tech, Alexandria, Alexandria County, VA": {
+    "query": "Virginia Tech, Alexandria, Alexandria County, VA",
+    "latitude": 38.804761,
+    "longitude": -77.051357,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-15T11:35:27.103741+00:00"
+  },
+  "Sleepy Hollow Preschool": {
+    "query": "Sleepy Hollow Preschool",
+    "latitude": 38.867334,
+    "longitude": -77.164702,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-15T11:35:29.563612+00:00"
   }
 }
