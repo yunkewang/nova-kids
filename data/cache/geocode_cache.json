@@ -5738,5 +5738,19 @@
     "longitude": -77.164702,
     "confidence": 0.9,
     "resolved_at": "2026-12-15T11:35:29.563612+00:00"
+  },
+  "Christmas Eve & Christmas Day": {
+    "query": "Christmas Eve & Christmas Day",
+    "latitude": 39.299082,
+    "longitude": -78.0564,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-18T20:10:30.621795+00:00"
+  },
+  "Chick Armstrong Rec Center": {
+    "query": "Chick Armstrong Rec Center",
+    "latitude": 38.837234,
+    "longitude": -77.058074,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-18T20:10:31.643936+00:00"
   }
 }
