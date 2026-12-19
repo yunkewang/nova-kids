@@ -5752,5 +5752,12 @@
     "longitude": -77.058074,
     "confidence": 0.9,
     "resolved_at": "2026-12-18T20:10:31.643936+00:00"
+  },
+  "Tysons Corner Children's Center, Tysons, VA": {
+    "query": "Tysons Corner Children's Center, Tysons, VA",
+    "latitude": 38.923524,
+    "longitude": -77.229238,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-19T19:28:43.706766+00:00"
   }
 }
