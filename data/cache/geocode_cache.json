@@ -5759,5 +5759,12 @@
     "longitude": -77.229238,
     "confidence": 0.9,
     "resolved_at": "2026-12-19T19:28:43.706766+00:00"
+  },
+  "Waterfront Park": {
+    "query": "Waterfront Park",
+    "latitude": 38.803378,
+    "longitude": -77.039435,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-22T18:01:54.823803+00:00"
   }
 }
