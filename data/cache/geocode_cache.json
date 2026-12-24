@@ -5766,5 +5766,40 @@
     "longitude": -77.039435,
     "confidence": 0.9,
     "resolved_at": "2026-12-22T18:01:54.823803+00:00"
+  },
+  "10420 Main St, Fairfax, VA 22030, Fairfax, Fairfax County, VA": {
+    "query": "10420 Main St, Fairfax, VA 22030, Fairfax, Fairfax County, VA",
+    "latitude": 38.846187,
+    "longitude": -77.307664,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-24T17:30:15.994368+00:00"
+  },
+  "6450 Sydenstricker Rd, Burke VA 22015-4274, Burke": {
+    "query": "6450 Sydenstricker Rd, Burke VA 22015-4274, Burke",
+    "latitude": 38.774932,
+    "longitude": -77.268109,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-24T17:30:17.365393+00:00"
+  },
+  "7130 Silver Lake BoulevardKingstowne, VA, 22315, Alexandria": {
+    "query": "7130 Silver Lake BoulevardKingstowne, VA, 22315, Alexandria",
+    "latitude": 38.763445,
+    "longitude": -77.155535,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-24T17:30:18.586944+00:00"
+  },
+  "11925 Bowman Towne DriveReston VA 20190-3306, Reston": {
+    "query": "11925 Bowman Towne DriveReston VA 20190-3306, Reston",
+    "latitude": 38.961469,
+    "longitude": -77.358505,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-24T17:30:20.172536+00:00"
+  },
+  "2501 Sherwood Hall Ln, Alexandria VA 22306-2799, Alexandria": {
+    "query": "2501 Sherwood Hall Ln, Alexandria VA 22306-2799, Alexandria",
+    "latitude": 38.74346,
+    "longitude": -77.074866,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-24T17:30:21.520999+00:00"
   }
 }
