@@ -5801,5 +5801,96 @@
     "longitude": -77.074866,
     "confidence": 0.9,
     "resolved_at": "2026-12-24T17:30:21.520999+00:00"
+  },
+  "Central Library (Arlington), Arlington, Arlington County, VA": {
+    "query": "Central Library (Arlington), Arlington, Arlington County, VA",
+    "latitude": 38.883787,
+    "longitude": -77.107184,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:37:59.134368+00:00"
+  },
+  "14200 St. Germain Dr, Centreville VA 20121-2299, Centreville": {
+    "query": "14200 St. Germain Dr, Centreville VA 20121-2299, Centreville",
+    "latitude": 38.83746,
+    "longitude": -77.440858,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:38:00.473085+00:00"
+  },
+  "4000 Stringfellow Rd, Chantilly, VA, 20151-2628, Chantilly": {
+    "query": "4000 Stringfellow Rd, Chantilly, VA, 20151-2628, Chantilly",
+    "latitude": 38.882637,
+    "longitude": -77.408189,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:38:01.708157+00:00"
+  },
+  "Birch Conference Room": {
+    "query": "Birch Conference Room",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-26T16:38:03.089372+00:00"
+  },
+  "Cozy Village Play Cafe": {
+    "query": "Cozy Village Play Cafe",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-26T16:38:04.328517+00:00"
+  },
+  "Commons Park @ West Falls": {
+    "query": "Commons Park @ West Falls",
+    "latitude": 38.900872,
+    "longitude": -77.189232,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:38:05.587953+00:00"
+  },
+  "717 Queen Street, Alexandria, VA, 22314, Alexandria": {
+    "query": "717 Queen Street, Alexandria, VA, 22314, Alexandria",
+    "latitude": 38.80782,
+    "longitude": -77.047153,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:38:06.816882+00:00"
+  },
+  "Central Library (Manassas), Manassas, Prince William County, VA": {
+    "query": "Central Library (Manassas), Manassas, Prince William County, VA",
+    "latitude": 38.752621,
+    "longitude": -77.483607,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:38:08.153578+00:00"
+  },
+  "8051 Ashton Avenue, Manassas, VA, 20109, Manassas": {
+    "query": "8051 Ashton Avenue, Manassas, VA, 20109, Manassas",
+    "latitude": 38.786919,
+    "longitude": -77.520552,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:38:09.299480+00:00"
+  },
+  "2811 Clarendon Boulevard, Arlington, VA 22201, Arlington, VA, Arlington": {
+    "query": "2811 Clarendon Boulevard, Arlington, VA 22201, Arlington, VA, Arlington",
+    "latitude": 38.874021,
+    "longitude": -77.089428,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:38:10.423555+00:00"
+  },
+  "Eads Room": {
+    "query": "Eads Room",
+    "latitude": 39.53504,
+    "longitude": -76.346543,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:38:12.122078+00:00"
+  },
+  "300 S Kensington St, Arlington, VA 22204, Arlington": {
+    "query": "300 S Kensington St, Arlington, VA 22204, Arlington",
+    "latitude": 38.863589,
+    "longitude": -77.125889,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:38:13.361611+00:00"
+  },
+  "8300 Sudley Road, Manassas, VA 20109, Manassas, VA, Manassas": {
+    "query": "8300 Sudley Road, Manassas, VA 20109, Manassas, VA, Manassas",
+    "latitude": 38.772446,
+    "longitude": -77.506111,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-26T16:38:14.505756+00:00"
   }
 }
