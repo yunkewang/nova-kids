@@ -5892,5 +5892,19 @@
     "longitude": -77.506111,
     "confidence": 0.9,
     "resolved_at": "2026-12-26T16:38:14.505756+00:00"
+  },
+  "Mary Riley Styles Public Library": {
+    "query": "Mary Riley Styles Public Library",
+    "latitude": 38.885861,
+    "longitude": -77.174637,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-27T17:34:19.507674+00:00"
+  },
+  "Aurora Hills Senior Center (735 18th St S, Arlington, VA 22202), Arlington, Arlington County, VA": {
+    "query": "Aurora Hills Senior Center (735 18th St S, Arlington, VA 22202), Arlington, Arlington County, VA",
+    "latitude": 38.857792,
+    "longitude": -77.059103,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-27T17:34:20.899885+00:00"
   }
 }
