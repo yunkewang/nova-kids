@@ -5906,5 +5906,516 @@
     "longitude": -77.059103,
     "confidence": 0.9,
     "resolved_at": "2026-12-27T17:34:20.899885+00:00"
+  },
+  "Outback Steakhouse (Select Locations)": {
+    "query": "Outback Steakhouse (Select Locations)",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:37:57.748176+00:00"
+  },
+  "InteractX": {
+    "query": "InteractX",
+    "latitude": 38.846349,
+    "longitude": -77.306064,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:37:58.935715+00:00"
+  },
+  "Barbara M. Donnellan Auditorium": {
+    "query": "Barbara M. Donnellan Auditorium",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:00.229704+00:00"
+  },
+  "Muse Paintbar (Ashburn), Ashburn, Loudoun County, VA": {
+    "query": "Muse Paintbar (Ashburn), Ashburn, Loudoun County, VA",
+    "latitude": 39.051267,
+    "longitude": -77.454464,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:01.588249+00:00"
+  },
+  "Bob Evans (Select Locations)": {
+    "query": "Bob Evans (Select Locations)",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:03.184850+00:00"
+  },
+  "Lovettsville Library 12 North Light Street, Lovettsville, VA, 20180, Lovettsville, VA": {
+    "query": "Lovettsville Library 12 North Light Street, Lovettsville, VA, 20180, Lovettsville, VA",
+    "latitude": 39.274253,
+    "longitude": -77.635539,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:04.396988+00:00"
+  },
+  "220 East Main Street, Purcellville, VA, 20132, Purcellville": {
+    "query": "220 East Main Street, Purcellville, VA, 20132, Purcellville",
+    "latitude": 39.136262,
+    "longitude": -77.712443,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:05.580197+00:00"
+  },
+  "Miller's Ale House": {
+    "query": "Miller's Ale House",
+    "latitude": 39.525629,
+    "longitude": -76.354533,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:06.759526+00:00"
+  },
+  "Herndon Fortnightly Meeting Room, Herndon, Fairfax County, VA": {
+    "query": "Herndon Fortnightly Meeting Room, Herndon, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:08.016254+00:00"
+  },
+  "Herndon Fortnightly Meeting Room, Herndon, VA": {
+    "query": "Herndon Fortnightly Meeting Room, Herndon, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:09.288302+00:00"
+  },
+  "Herndon Fortnightly Meeting Room, Fairfax County, VA": {
+    "query": "Herndon Fortnightly Meeting Room, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:10.532040+00:00"
+  },
+  "Herndon Fortnightly Meeting Room": {
+    "query": "Herndon Fortnightly Meeting Room",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:11.818909+00:00"
+  },
+  "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2, Tyson, Fairfax County, VA": {
+    "query": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2, Tyson, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:13.134901+00:00"
+  },
+  "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2, Tyson, VA": {
+    "query": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2, Tyson, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:14.390132+00:00"
+  },
+  "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2, Fairfax County, VA": {
+    "query": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:15.727324+00:00"
+  },
+  "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2": {
+    "query": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:17.147799+00:00"
+  },
+  "Pohick Meeting Room 1": {
+    "query": "Pohick Meeting Room 1",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:18.405860+00:00"
+  },
+  "Thomas Jefferson Meeting Room 1": {
+    "query": "Thomas Jefferson Meeting Room 1",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:19.817532+00:00"
+  },
+  "Lorton Meeting Room, Lorton, Fairfax County, VA": {
+    "query": "Lorton Meeting Room, Lorton, Fairfax County, VA",
+    "latitude": 38.703646,
+    "longitude": -77.210188,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:21.103105+00:00"
+  },
+  "Centreville Meeting Room 1, Centreville, Fairfax County, VA": {
+    "query": "Centreville Meeting Room 1, Centreville, Fairfax County, VA",
+    "latitude": 38.837064,
+    "longitude": -77.430093,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:22.472556+00:00"
+  },
+  "Burke Centre Meeting Room, Burke, Fairfax County, VA": {
+    "query": "Burke Centre Meeting Room, Burke, Fairfax County, VA",
+    "latitude": 38.780682,
+    "longitude": -77.305529,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:23.981433+00:00"
+  },
+  "Reston Meeting Room 1, Reston, Fairfax County, VA": {
+    "query": "Reston Meeting Room 1, Reston, Fairfax County, VA",
+    "latitude": 38.963247,
+    "longitude": -77.360283,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:25.302078+00:00"
+  },
+  "Chantilly Meeting Room, Chantilly, Fairfax County, VA": {
+    "query": "Chantilly Meeting Room, Chantilly, Fairfax County, VA",
+    "latitude": 38.891787,
+    "longitude": -77.431549,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:26.643406+00:00"
+  },
+  "Dolley Madison Meeting Room 1": {
+    "query": "Dolley Madison Meeting Room 1",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:27.892842+00:00"
+  },
+  "Oakton Meeting Room 1, Oakton, Fairfax County, VA": {
+    "query": "Oakton Meeting Room 1, Oakton, Fairfax County, VA",
+    "latitude": 38.857587,
+    "longitude": -77.333109,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:29.189592+00:00"
+  },
+  "Richard Byrd Meeting Room 1": {
+    "query": "Richard Byrd Meeting Room 1",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:30.668972+00:00"
+  },
+  "8601 Mathis Avenue, Manassas, VA, 20110, Manassas": {
+    "query": "8601 Mathis Avenue, Manassas, VA, 20110, Manassas",
+    "latitude": 38.757661,
+    "longitude": -77.465415,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:32.135358+00:00"
+  },
+  "Tysons-Pimmit Library, Tyson, Fairfax County, VA": {
+    "query": "Tysons-Pimmit Library, Tyson, Fairfax County, VA",
+    "latitude": 38.906937,
+    "longitude": -77.206436,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:33.417216+00:00"
+  },
+  "Longfellow Room": {
+    "query": "Longfellow Room",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:34.744087+00:00"
+  },
+  "Sherwood Meeting Room": {
+    "query": "Sherwood Meeting Room",
+    "latitude": 39.196848,
+    "longitude": -76.922987,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:36.068862+00:00"
+  },
+  "42245 Black Hops Ln, Leesburg, VA 20176, USA, Leesburg, VA, 20176, Leesburg": {
+    "query": "42245 Black Hops Ln, Leesburg, VA 20176, USA, Leesburg, VA, 20176, Leesburg",
+    "latitude": 39.221486,
+    "longitude": -77.537587,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:37.369053+00:00"
+  },
+  "Quincy Room": {
+    "query": "Quincy Room",
+    "latitude": 38.847421,
+    "longitude": -76.931964,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:38.572501+00:00"
+  },
+  "Martha Washington Meeting Room": {
+    "query": "Martha Washington Meeting Room",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:39.830259+00:00"
+  },
+  "Centreville Library, Centreville, Fairfax County, VA": {
+    "query": "Centreville Library, Centreville, Fairfax County, VA",
+    "latitude": 38.83746,
+    "longitude": -77.440858,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:41.320997+00:00"
+  },
+  "Kings Park Meeting Room": {
+    "query": "Kings Park Meeting Room",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:42.674108+00:00"
+  },
+  "120 N. Virginia Ave., Falls Church, VA, 22046, Falls Church": {
+    "query": "120 N. Virginia Ave., Falls Church, VA, 22046, Falls Church",
+    "latitude": 38.885861,
+    "longitude": -77.174637,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:43.896816+00:00"
+  },
+  "Campbell Room": {
+    "query": "Campbell Room",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:45.207028+00:00"
+  },
+  "Martha Washington Conference Room": {
+    "query": "Martha Washington Conference Room",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:46.489598+00:00"
+  },
+  "Great Falls Meeting Room, Great Falls, Fairfax County, VA": {
+    "query": "Great Falls Meeting Room, Great Falls, Fairfax County, VA",
+    "latitude": 38.998901,
+    "longitude": -77.291183,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:47.836611+00:00"
+  },
+  "100 Park Central Plaza, Suite 100, Manassas Park, VA, 20111, Manassas": {
+    "query": "100 Park Central Plaza, Suite 100, Manassas Park, VA, 20111, Manassas",
+    "latitude": 38.766437,
+    "longitude": -77.442036,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:49.357630+00:00"
+  },
+  "Loft": {
+    "query": "Loft",
+    "latitude": 38.304678,
+    "longitude": -77.511791,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:50.567412+00:00"
+  },
+  "Tysons-Pimmit Meeting Room 1, Tyson, Fairfax County, VA": {
+    "query": "Tysons-Pimmit Meeting Room 1, Tyson, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:52.060120+00:00"
+  },
+  "Tysons-Pimmit Meeting Room 1, Tyson, VA": {
+    "query": "Tysons-Pimmit Meeting Room 1, Tyson, VA",
+    "latitude": 38.931079,
+    "longitude": -77.236436,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:53.492837+00:00"
+  },
+  "Reston Children's Department, Reston, Fairfax County, VA": {
+    "query": "Reston Children's Department, Reston, Fairfax County, VA",
+    "latitude": 38.936823,
+    "longitude": -77.354682,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:54.815664+00:00"
+  },
+  "John Marshall Meeting Room 1": {
+    "query": "John Marshall Meeting Room 1",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:38:56.211997+00:00"
+  },
+  "Chantilly Library, Chantilly, Fairfax County, VA": {
+    "query": "Chantilly Library, Chantilly, Fairfax County, VA",
+    "latitude": 38.882637,
+    "longitude": -77.408189,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:57.544512+00:00"
+  },
+  "Riverbend Park": {
+    "query": "Riverbend Park",
+    "latitude": 39.019261,
+    "longitude": -77.250371,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:38:58.790132+00:00"
+  },
+  "Reston Teen Space, Reston, Fairfax County, VA": {
+    "query": "Reston Teen Space, Reston, Fairfax County, VA",
+    "latitude": 38.963247,
+    "longitude": -77.360283,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:00.134644+00:00"
+  },
+  "Herndon Fortnightly Maker Lab, Herndon, Fairfax County, VA": {
+    "query": "Herndon Fortnightly Maker Lab, Herndon, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:39:01.541844+00:00"
+  },
+  "Herndon Fortnightly Maker Lab, Herndon, VA": {
+    "query": "Herndon Fortnightly Maker Lab, Herndon, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:39:03.023262+00:00"
+  },
+  "Herndon Fortnightly Maker Lab, Fairfax County, VA": {
+    "query": "Herndon Fortnightly Maker Lab, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:39:04.305915+00:00"
+  },
+  "Herndon Fortnightly Maker Lab": {
+    "query": "Herndon Fortnightly Maker Lab",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:39:05.675396+00:00"
+  },
+  "9419 Battle Street, Manassas, VA, 20110, Manassas": {
+    "query": "9419 Battle Street, Manassas, VA, 20110, Manassas",
+    "latitude": 38.75049,
+    "longitude": -77.472323,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:06.868694+00:00"
+  },
+  "Sherwood Center": {
+    "query": "Sherwood Center",
+    "latitude": 38.898334,
+    "longitude": -76.993203,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:08.045188+00:00"
+  },
+  "Tysons-Pimmit Meeting Room 2, Tyson, Fairfax County, VA": {
+    "query": "Tysons-Pimmit Meeting Room 2, Tyson, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:39:09.381127+00:00"
+  },
+  "Tysons-Pimmit Meeting Room 2, Tyson, VA": {
+    "query": "Tysons-Pimmit Meeting Room 2, Tyson, VA",
+    "latitude": 38.907407,
+    "longitude": -77.205257,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:10.800927+00:00"
+  },
+  "Great Falls Conference Room, Great Falls, Fairfax County, VA": {
+    "query": "Great Falls Conference Room, Great Falls, Fairfax County, VA",
+    "latitude": 38.998901,
+    "longitude": -77.291183,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:12.271396+00:00"
+  },
+  "Dolley Madison Meeting Room 1, McLean, Fairfax County, VA": {
+    "query": "Dolley Madison Meeting Room 1, McLean, Fairfax County, VA",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:39:13.724664+00:00"
+  },
+  "Dolley Madison Meeting Room 1, McLean, VA": {
+    "query": "Dolley Madison Meeting Room 1, McLean, VA",
+    "latitude": 38.924531,
+    "longitude": -77.210104,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:15.154588+00:00"
+  },
+  "Reston Meeting Room 2, Reston, Fairfax County, VA": {
+    "query": "Reston Meeting Room 2, Reston, Fairfax County, VA",
+    "latitude": 39.002218,
+    "longitude": -77.353508,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:16.535527+00:00"
+  },
+  "36441 Blueridge View Lane, Purcellville, VA, 20132, Purcellville": {
+    "query": "36441 Blueridge View Lane, Purcellville, VA, 20132, Purcellville",
+    "latitude": 39.130273,
+    "longitude": -77.746196,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:17.795084+00:00"
+  },
+  "Martha Washington Meeting Room 104B": {
+    "query": "Martha Washington Meeting Room 104B",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:39:19.131423+00:00"
+  },
+  "Winkler Botanical Preserve": {
+    "query": "Winkler Botanical Preserve",
+    "latitude": 38.828164,
+    "longitude": -77.121215,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:20.314120+00:00"
+  },
+  "Conference Room (E151)": {
+    "query": "Conference Room (E151)",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:39:21.520248+00:00"
+  },
+  "City of Fairfax Library, Fairfax, Fairfax County, VA": {
+    "query": "City of Fairfax Library, Fairfax, Fairfax County, VA",
+    "latitude": 38.846964,
+    "longitude": -77.303717,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:22.917613+00:00"
+  },
+  "Group Study Room 3, Group Study Room 4": {
+    "query": "Group Study Room 3, Group Study Room 4",
+    "latitude": null,
+    "longitude": null,
+    "confidence": null,
+    "resolved_at": "2026-12-28T22:39:24.320647+00:00"
+  },
+  "Centreville Conference Room, Centreville, Fairfax County, VA": {
+    "query": "Centreville Conference Room, Centreville, Fairfax County, VA",
+    "latitude": 38.837064,
+    "longitude": -77.430093,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:25.778757+00:00"
+  },
+  "Sportrock Climbing Centers (Sterling), Sterling, Loudoun County, VA": {
+    "query": "Sportrock Climbing Centers (Sterling), Sterling, Loudoun County, VA",
+    "latitude": 39.019482,
+    "longitude": -77.412206,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:27.121193+00:00"
+  },
+  "International Spy Museum 700 L'Enfant Plaza, SW, Washington, DC, 20024": {
+    "query": "International Spy Museum 700 L'Enfant Plaza, SW, Washington, DC, 20024",
+    "latitude": 38.883955,
+    "longitude": -77.025537,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:28.366359+00:00"
+  },
+  "Ashburn area Ashburn, VA, Ashburn, Loudoun County, VA": {
+    "query": "Ashburn area Ashburn, VA, Ashburn, Loudoun County, VA",
+    "latitude": 39.029784,
+    "longitude": -77.474415,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:29.770998+00:00"
+  },
+  "Sterling Community Center Sterling Community Center, Sterling, VA": {
+    "query": "Sterling Community Center Sterling Community Center, Sterling, VA",
+    "latitude": 38.998977,
+    "longitude": -77.402006,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:30.966115+00:00"
+  },
+  "Main Theater": {
+    "query": "Main Theater",
+    "latitude": 38.882554,
+    "longitude": -78.504283,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:32.164212+00:00"
+  },
+  "4500 Patriot Cir, Fairfax, 22030, Fairfax": {
+    "query": "4500 Patriot Cir, Fairfax, 22030, Fairfax",
+    "latitude": 38.826861,
+    "longitude": -77.309675,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-28T22:39:33.398126+00:00"
   }
 }
