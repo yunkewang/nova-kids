@@ -6417,5 +6417,33 @@
     "longitude": -77.309675,
     "confidence": 0.9,
     "resolved_at": "2026-12-28T22:39:33.398126+00:00"
+  },
+  "Dave & Buster's (Fairfax & Springfield Locations), Fairfax, Fairfax County, VA": {
+    "query": "Dave & Buster's (Fairfax & Springfield Locations), Fairfax, Fairfax County, VA",
+    "latitude": 38.77417,
+    "longitude": -77.175462,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-29T18:14:08.735629+00:00"
+  },
+  "355 Water St, Washington, DC 20003": {
+    "query": "355 Water St, Washington, DC 20003",
+    "latitude": 38.872814,
+    "longitude": -77.004209,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-29T18:14:09.950805+00:00"
+  },
+  "The Branch 49 Catoctin Circle Southeast, Leesburg, VA 20175, Leesburg, VA, Leesburg, Loudoun County, VA": {
+    "query": "The Branch 49 Catoctin Circle Southeast, Leesburg, VA 20175, Leesburg, VA, Leesburg, Loudoun County, VA",
+    "latitude": 39.105974,
+    "longitude": -77.563309,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-29T18:14:11.426332+00:00"
+  },
+  "Barnes & Noble (Fairfax), Fairfax, Fairfax County, VA": {
+    "query": "Barnes & Noble (Fairfax), Fairfax, Fairfax County, VA",
+    "latitude": 38.85412,
+    "longitude": -77.356822,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-29T18:14:12.722302+00:00"
   }
 }
