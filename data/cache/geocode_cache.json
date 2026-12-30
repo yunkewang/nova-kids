@@ -6445,5 +6445,12 @@
     "longitude": -77.356822,
     "confidence": 0.9,
     "resolved_at": "2026-12-29T18:14:12.722302+00:00"
+  },
+  "Chantilly Conference Room, Chantilly, Fairfax County, VA": {
+    "query": "Chantilly Conference Room, Chantilly, Fairfax County, VA",
+    "latitude": 38.879627,
+    "longitude": -77.459941,
+    "confidence": 0.9,
+    "resolved_at": "2026-12-30T21:28:41.030056+00:00"
   }
 }
