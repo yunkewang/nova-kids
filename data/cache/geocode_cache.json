@@ -6452,5 +6452,19 @@
     "longitude": -77.459941,
     "confidence": 0.9,
     "resolved_at": "2026-12-30T21:28:41.030056+00:00"
+  },
+  "136 W. Jefferson St, Falls Church, VA, 22046, Falls Church": {
+    "query": "136 W. Jefferson St, Falls Church, VA, 22046, Falls Church",
+    "latitude": 38.885876,
+    "longitude": -77.164943,
+    "confidence": 0.9,
+    "resolved_at": "2027-01-01T18:42:54.859978+00:00"
+  },
+  "Cameron Run Park": {
+    "query": "Cameron Run Park",
+    "latitude": 38.803968,
+    "longitude": -77.097216,
+    "confidence": 0.9,
+    "resolved_at": "2027-01-01T18:42:56.010040+00:00"
   }
 }
